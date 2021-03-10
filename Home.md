@@ -1,7 +1,8 @@
-This wiki should help you understand how to use and manage the Driving-Simulator website.
+# Purpose
+This wiki should help you understand how to use and manage the Driving-Simulator app. It both explain how to use the app, and how to change it under the hood. To understand the technical details under the hood, one should have basic understanding of Javascript and ReactJS, and also some knowledge on Firebase Cloud Firestore and noSQL.
 
 # URL's
-
+Here are a few internet addresses to help you find your way around the app.
 ### Production URL's
 Settings:\
 https://driving-simulator-tau.web.app/settings
