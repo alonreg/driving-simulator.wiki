@@ -18,6 +18,7 @@ In order to create a new set, go to:
 
 ### Page Selector
 ![page numbering](https://firebasestorage.googleapis.com/v0/b/driving-simulator-tau-test.appspot.com/o/wiki%2Fpagenumbers.PNG?alt=media&token=56bcbce6-8979-4b36-adfd-2c350f8d3278)
+
 The Page Selector lets you edit multiple pages, and creating new ones. First, edit page 1.
 Later, press the + button, and add a second page. Add content to this page, and move on to the next pages. You can always go back to edit previous pages. Currently, deleting pages is not supported, so plan ahead. Also, adding pages after submission is not supported.
 
