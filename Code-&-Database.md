@@ -1,4 +1,10 @@
 Here you'll find information about the code base, and how to add to it, or edit it. For more information on the code, refer to the comments at the code.
+All of the code can be found here at this Git. However, in order to maintain the app's security, no private keys are uploaded to the git. They should either be extracted from firebase, or obtained from another admin of the app. When setting up the code on another computer, 2 files should be added to `src`:
+* `end.dev`
+* `env.production`
+
+Both of these files will hold their environments keys, that are necessary for getting data to, and from, the firebase service. Please use the `env.example` file as a template.
+
 
 The app was built using the [React](https://reactjs.org/) framework. The app uses a model of Backend as a service, meaning there's no backend code, but instead it uses Firestore for it's backend.
 All processings are done at the frontend side (at the user's broweser). The backend serves the frontend with data from a [noSQL](https://en.wikipedia.org/wiki/NoSQL) database.
