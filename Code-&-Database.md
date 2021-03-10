@@ -37,6 +37,9 @@ This is a module that handles all calls to firebase, and exports them so other c
 ### `Components` folder
 This **folder** contains all sub-components in the app, such as `calculator.jsx` and `drivingConsole.jsx`.
 
+### CSS
+All of the stylesheet design in this app was made in seperate CSS files. Each CSS file holds the name of the page it's in charge of. For example, `experiment.css` is in charge of the `Experiment.js` file, and the `Experiment` component.
+
 ***
 
 # Firebase
