@@ -1,11 +1,14 @@
 # Menu
-* [Main][home]
-* [Code & Database][techdocs]
-* [Log][usermanual]
-* [Parameters]
-* [Pre Experiment]
-* [Experiment]
+* [Main][main]
+* [Code & Database][codeDatabase]
+* [Log][log]
+* [Parameters][parameters]
+* [Pre Experiment][preExperiment]
+* [Experiment][experiment]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[main]: https://github.com/alonreg/driving-simulator/wiki
+[codeDatabase]: https://github.com/alonreg/driving-simulator/wiki/Code-&-Database
+[log]: https://github.com/alonreg/driving-simulator/wiki/Log
+[parameters]: https://github.com/alonreg/driving-simulator/wiki/Parameters
+[preExperiment]: https://github.com/alonreg/driving-simulator/wiki/Pre-Experiment
+[experiment]: https://github.com/alonreg/driving-simulator/wiki/Experiment-Flow
