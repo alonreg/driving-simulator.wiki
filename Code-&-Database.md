@@ -33,6 +33,10 @@ This file takes charge of the settings section, where admin managment takes plac
 ### `Firebase.js`
 This is a module that handles all calls to firebase, and exports them so other components can use it.
 
+
+### Components folder
+This **folder** contains all sub-components in the app, such as `calculator.jsx` and `drivingConsole.jsx`.
+
 ***
 
 # Firebase
