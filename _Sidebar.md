@@ -1,7 +1,10 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# Menu
+* [Main][home]
+* [Code & Database][techdocs]
+* [Log][usermanual]
+* [Parameters]
+* [Pre Experiment]
+* [Experiment]
 
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
