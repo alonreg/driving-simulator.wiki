@@ -1,1 +1,0 @@
-explanation about the experiment itslef
