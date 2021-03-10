@@ -1,0 +1,53 @@
+Here you'll find information about the code base, and how to add, or edit it. For more information on the code, refer to the comments at the code.
+
+The app was built using the [React](https://reactjs.org/) framework. The app uses a model of Backend as a service, meaning there's no backend code, but instead it uses Firestore for it's backend.
+All processings are done at the frontend side (at the user's broweser). The backend serves the frontend with data from a [noSQL](https://en.wikipedia.org/wiki/NoSQL) database.
+
+Here is an overview of the code structure:
+
+### `Index.js`
+The root file, which just routes to `<App />` at `app.js`.
+
+### `App.js`
+This js file holds routing and url-parameter managment. It controls where a URL routes to, and extracts the url-parameters from it. For example:
+
+`<Route path="/:id/:urlInfoDataId/2" children={<Experiment />} />`
+
+`:id` provides the parameters set id (parameters set name), and `:urlInfoDataID` provides the pre-experiment set id.
+
+### `InfromationPage.js`
+This files takes charge of the pre-experiment part, where users see a consent message, instructions, and are asked a few questions.
+
+### `Experiment.js`
+This file takes charge of the experiment section, managing the experiment flow, from start to end.
+
+### `Settings.js`
+This file takes charge of the settings section, where admin managment takes place. 
+
+### `Firebase.js`
+This is a module that handles all calls to firebase, and exports them so other components can use it.
+
+***
+
+# Firebase
+### Database Structure
+The Firebase Cloud Firestore noSQL database handles the backend needs for this app.
+At the root, there are 3 collections:
+* `parameters` - saves all parameters sets. Each `parameters` document is named by it's name (`set-1` for example).
+* `preExperiment` - saves all pre-experiment sets. Inside each set, there's a `bodyList` field which contains all bodies, a `titles` field, which contains each title, and `images` which contains both images and answer-options for the questions at the end.
+* `sessions` - saves all user sessions, even multiple sessions for the same user. Each document inside `sessions` is a single unique **user**. Each user contains a field for each session they had. Each of this fields is named by the timestamp when the session began. To sum up: `sessions > user-id > timestamp of session`
+
+### Authentication
+Firebase is also used for authenticating users. Every user of the experiment is authenticated anonymously, with a cookie. This means that whenever he enters the experiment from the same browser (not in incognito mode), it's data will be kept under the same user.
+Moreover, authentication is used for the Settings section of the app. To use it, one needs to add his user to the user list under `Authentication > Users`.
+
+### Management
+To manage the database, one first needs to gain permission for this project. Permissions can be changed under `Project Settings > Users and Permissions`.
+Thinks to keep in mind to keep firebase working properly:
+* Rules - under `Cloud Firestore > Rules` there are rules which can prevent certain users from changing the database. In case of a sudden problem, it's possible the rules are expired and needs to be updated with a newer date.
+* Seperation between TEST and PRODUCTION databases. Make sure you're using the correct one.
+
+
+
+logic 
+structure
