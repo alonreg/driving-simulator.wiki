@@ -1,4 +1,4 @@
-Here you'll find information about the code base, and how to add, or edit it. For more information on the code, refer to the comments at the code.
+Here you'll find information about the code base, and how to add to it, or edit it. For more information on the code, refer to the comments at the code.
 
 The app was built using the [React](https://reactjs.org/) framework. The app uses a model of Backend as a service, meaning there's no backend code, but instead it uses Firestore for it's backend.
 All processings are done at the frontend side (at the user's broweser). The backend serves the frontend with data from a [noSQL](https://en.wikipedia.org/wiki/NoSQL) database.
