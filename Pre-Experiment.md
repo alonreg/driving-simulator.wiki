@@ -1,10 +1,30 @@
 Pre-Experiment refers to the part that comes before the experiment. This part's goal is to explain the end user how to use the driving simulator, while also collecting user information with a few questions at the end. This section uses GIF's and images to ilustrate the gameplay.
-Keep in mind the URL has 3 flags at the end, that helps navigate to the correct position at the pre-experiment part:
+
+# Random Settings
+When routing to `https://driving-simulator-tau-test.web.app/`, which is the root page, the user will get a random redirect to one of 4 presets:
+> 1173745299, 3528014733, 7230534658, 8455407314
+
+Random Settings should be used when there're several parameters sets, and the user should be routed to one of them.
+### Edit Random Settings
+At `Redirector.jsx` file, change the following line to change the setting list to be used:
+
+`  let id = getRandomFromArray([1173745299, 3528014733, 7230534658, 8455407314]);
+`  (The numbers represent the parameters-sets names)
+
+The following line controls the pre-experiment set:
+
+`  let infoData = getRandomFromArray([3217492]);
+`
+
+# Custom settings
+When a custom setting is needed, the url can be used to create a custom parameters set. Keep in mind the URL has 3 flags at the end, that helps create this custom set:
 * First flag is the pre-experiment set's name. For example, `info-1`. It's advised to use meaningless, random, non-verbal names, such as `123XYZ` in order to prevent the user from changing to a different set.
 * Second flag is either `1` or `2`. If set to `1`, than it will go to pre-experiment. Otherwise, it will go to the experiment.
 * Third flag is the page number in the pre-experiment. It's written as `page-X`, while `X` is a positive number (`page-11` for example).
 For example, here's a URL reffering to the 10th page at the pre-experiment part:
 > https://driving-simulator-tau-test.web.app/test-1/ **info-1 / 1 / page-10**
+
+***
 
 # Pre-Experiment Structure
 The pre-experiment section has 3 main parts, in the following order:
