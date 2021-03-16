@@ -31,12 +31,22 @@ The title of the current page.
 ### Body
 The main body of text, at the current page.
 
-### Image / Questions
-This box can either have an image url, such as _https://googleapis.com/image.png_ or questions for the question part of the pre-experiment section.
-The question body ("what is your age?" for example) should be written at the Body box. The question options, would be entered in the following format:
-> option1,option2,option3,etc
-For example, the body of page 11 would have: "What is your age?", and the Image/Questions box would have: "10-20,21-22,23-30,31+".
-Another example: Body - "How are you?", Images/Questions - "fine,not fine,okay". Please avoid adding a space between options (for example, **avoid:** "opt1 ,opt2", or "opt1 , opt2", or "opt1, opt2").
+
+### Image 
+An image or GIF can be added to a screen through the `Image / Question` box. To add an image, first capture it using windows snipping tool, or print-screen. Then, save the file, and upload it to [Firebase storage](https://console.firebase.google.com/u/0/project/driving-simulator-tau/storage/driving-simulator-tau.appspot.com/files). Last, copy the URL of the uploaded file to the `Image / Question` box.
+
+### Questions
+The last part of the pre-experiment section consists of questions. The body of the questions (e.g. the question itslef) should be inserted at the `body` text box. for example:
+> What is your age?
+
+The options for question's answer should be added to the `Image / Questions` text box. They should be written in the following format:
+> option_1,option_2,option_3
+
+Example: 
+The question - `How are you?` would be inserted at the `body` text box. The `Images/Questions` text box will contain the following text:
+>"fine,not fine,okay".
+
+Please avoid adding a space between options (for example, **avoid:** `opt1 ,opt2`, or `opt1 , opt2`, or `opt1, opt2` - those examples contain too many spaces).
 
 # Edit Pre-Experiment Set
 In order to edit an existing pre-experiment set, go to:
