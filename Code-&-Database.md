@@ -59,3 +59,7 @@ To manage the database, one first needs to gain permission for this project. Per
 Thinks to keep in mind to keep firebase working properly:
 * Rules - under `Cloud Firestore > Rules` there are rules which can prevent certain users from changing the database. In case of a sudden problem, it's possible the rules are expired and needs to be updated with a newer date.
 * TEST and PRODUCTION are seperated (!) and have seperated databases - Make sure you're using the correct one. Make sure to add users to both.
+
+### Deployment
+When an update is applied to the code, the app can be updated with a deployment. To automate the deployment proccess, 2 scripts were made, and they are available at:
+> ...
