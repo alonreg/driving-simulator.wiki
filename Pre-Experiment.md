@@ -40,7 +40,7 @@ In order to create a new set, go to:
 ![page numbering](https://firebasestorage.googleapis.com/v0/b/driving-simulator-tau-test.appspot.com/o/wiki%2Fpagenumbers.PNG?alt=media&token=56bcbce6-8979-4b36-adfd-2c350f8d3278)
 
 The Page Selector lets you edit multiple pages, and creating new ones. First, edit page 1.
-Later, press the + button, and add a second page. Add content to this page, and move on to the next pages. You can always go back to edit previous pages. Currently, deleting pages is not **currently** supported, so plan ahead.
+Later, press the + button, and add a second page. Add content to this page, and move on to the next pages. You can always go back to edit previous pages. Deleting pages is not **currently** supported, so plan ahead.
 
 ### Setting Name
 Choose a name to your pre-experiment set. Prefer to use non-verbal, random, meaningless names, such as "123XYZ". Names cannot be changed after submission. The Setting Name won't be changed when you move between different pages.
