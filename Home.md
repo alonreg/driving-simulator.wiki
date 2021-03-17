@@ -44,3 +44,4 @@ After conducting an experiment, data can be viewed in the Log tab, at the settin
 
 # TODO
 1. Explain pre-text encoded text (such as `&nbsp`).
+2. GIF capturing with LICEcap
