@@ -5,6 +5,14 @@ All of the code can be found here at this Git. However, in order to maintain the
 
 Both of these files will hold their environments keys, that are necessary for getting data to, and from, the firebase service. Please use the `env.example` file as a template.
 
+# Quick Start
+
+The following stages are needed to set this app on a computer:
+1. Download `[Node.js](https://nodejs.org/en/download/)`.
+2. Clone this git.
+3. Navigate to the repository's directory.
+4. Enter `node install` to install all dependencies.
+
 ### Further Explanation Regarding `env.production` and `env.dev`
 
 For each of the following, do as follows:
