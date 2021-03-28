@@ -17,10 +17,10 @@ The following stages are needed to set this app on a computer:
 
 For each of the following, do as follows:
 * `REACT_APP_API_KEY` - in `Project Settings`, copy the `Web API key`.
-* `REACT_APP_AUTH_DOMAIN` - in `Project Settings`, replace `temp` with `Public-facing name`.
-* `REACT_APP_DATABASE_URL` - in `Project Settings`, replace `temp` with `Public-facing name`.
-* `REACT_APP_PROJECT_ID` - in `Project Settings`, copy the `Project number`. 
-* `REACT_APP_STORAGE_BUCKET` - in `Project Settings`, replace `temp` with `Public-facing name` 
+* `REACT_APP_AUTH_DOMAIN` - in `Project Settings`, replace `temp` with `Project name`.
+* `REACT_APP_DATABASE_URL` - in `Project Settings`, replace `temp` with `Project name`.
+* `REACT_APP_PROJECT_ID` - in `Project Settings`, copy the `Project name`. 
+* `REACT_APP_STORAGE_BUCKET` - in `Project Settings`, replace `temp` with `Project name` 
 * `REACT_APP_MESSAGING_SENDER_ID` - in `Project Settings`, go to `Cloud Messaging`, copy `Messaging ID`.
 * `REACT_APP_APP_ID` - in `Project Settings`, copy the `App ID`.
 * `REACT_APP_MEASUREMENT_ID`- `unknown`
