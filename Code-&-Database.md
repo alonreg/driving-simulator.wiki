@@ -5,6 +5,17 @@ All of the code can be found here at this Git. However, in order to maintain the
 
 Both of these files will hold their environments keys, that are necessary for getting data to, and from, the firebase service. Please use the `env.example` file as a template.
 
+### Further Explanation Regarding `env.production` and `env.dev`
+
+For each of the following, do as follows:
+* `REACT_APP_API_KEY` - in `Project Settings`, copy the `Web API key`.
+* `REACT_APP_AUTH_DOMAIN` - in `Project Settings`, replace `temp` with `Public-facing name`.
+* `REACT_APP_DATABASE_URL` - in `Project Settings`, replace `temp` with `Public-facing name`.
+* `REACT_APP_PROJECT_ID` - in `Project Settings`, copy the `Project number`. 
+* `REACT_APP_STORAGE_BUCKET` - in `Project Settings`, replace `temp` with `Public-facing name` 
+* `REACT_APP_MESSAGING_SENDER_ID` - in `Project Settings`, go to `Cloud Messaging`, copy `Messaging ID`.
+* `REACT_APP_APP_ID` - in `Project Settings`, copy the `App ID`.
+* `REACT_APP_MEASUREMENT_ID`- `unknown`
 
 The app was built using the [React](https://reactjs.org/) framework. The app uses a model of Backend as a service, meaning there's no backend code, but instead it uses Firestore for it's backend.
 All processings are done at the frontend side (at the user's broweser). The backend serves the frontend with data from a [noSQL](https://en.wikipedia.org/wiki/NoSQL) database.
