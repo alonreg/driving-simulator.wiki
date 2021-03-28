@@ -17,6 +17,9 @@ For each of the following, do as follows:
 * `REACT_APP_APP_ID` - in `Project Settings`, copy the `App ID`.
 * `REACT_APP_MEASUREMENT_ID`- `unknown`
 
+Make sure you copy production domain data to the `env.production`, and development domain data to `env.dev`.
+
+
 The app was built using the [React](https://reactjs.org/) framework. The app uses a model of Backend as a service, meaning there's no backend code, but instead it uses Firestore for it's backend.
 All processings are done at the frontend side (at the user's broweser). The backend serves the frontend with data from a [noSQL](https://en.wikipedia.org/wiki/NoSQL) database.
 
