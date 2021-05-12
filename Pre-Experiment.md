@@ -54,6 +54,7 @@ The main body of text, at the current page.
 
 ### Image 
 An image or GIF can be added to a screen through the `Image / Question` box. To add an image, first capture it using windows snipping tool, or print-screen. Then, save the file, and upload it to [Firebase storage](https://console.firebase.google.com/u/0/project/driving-simulator-tau/storage/driving-simulator-tau.appspot.com/files). Last, copy the URL of the uploaded file to the `Image / Question` box.
+Videos can be added through this box too. Just hit the "share" button on the youtube site, and copy the link. It should look like this: `youtu.be/Som3tH1ng`
 
 ### Questions
 The last part of the pre-experiment section consists of questions. The body of the questions (e.g. the question itslef) should be inserted at the `body` text box. for example:
