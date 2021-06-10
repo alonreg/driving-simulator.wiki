@@ -38,10 +38,3 @@ For managment purposes, the general workflow will be as such:
 > https://driving-simulator-tau-test.web.app/ _**X**_ / _**Y**_ /1/page-1
 
 After conducting an experiment, data can be viewed in the Log tab, at the settings page.
-
-
-***
-
-# TODO
-1. Explain pre-text encoded text (such as `&nbsp`).
-2. GIF capturing with LICEcap
